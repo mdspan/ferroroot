@@ -1,0 +1,11 @@
+Package: ferroroot
+Type: Package
+Title: Fast Unit Root Tests
+Version: 1.0.0
+Authors@R: person("mdspan", role = c("aut", "cre"))
+Description: Fast Unit Root Tests using Rust. Provides ADF, DFGLS, PP, and KPSS
+    tests with automatic lag selection, bootstrap p-values, and OLS regression.
+License: MIT + file LICENSE
+Encoding: UTF-8
+SystemRequirements: Cargo (Rust's package manager), rustc
+Config/rextendr/version: 0.3.1

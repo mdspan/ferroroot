@@ -1,0 +1,25 @@
+# R package build artifacts
+*.tar.gz
+*.Rcheck/
+.Rproj.user/
+*.Rproj
+
+# Rust build artifacts
+src/rust/target/
+src/rust/Cargo.lock
+src/.cargo/
+
+# Compiled shared objects
+src/*.o
+src/*.so
+src/*.dll
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
